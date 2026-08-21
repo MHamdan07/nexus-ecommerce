@@ -60,15 +60,15 @@ export default function QuickDemoBar() {
 
   return (
     <div className="fixed bottom-4 left-4 z-40">
-      <div className="bg-slate-900/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-700/80 shadow-2xl rounded-2xl p-2.5 text-white transition-all duration-200">
-        <div className="flex items-center justify-between gap-3 px-2 pb-1.5 border-b border-slate-800">
+      <div className="bg-zinc-950/95 dark:bg-zinc-950/95 backdrop-blur-xl border border-zinc-800 shadow-2xl rounded-xl p-2 text-white transition-all duration-200">
+        <div className="flex items-center justify-between gap-3 px-2 pb-1.5 border-b border-zinc-800/80">
           <div className="flex items-center gap-2">
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-500"></span>
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-medusa-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-medusa-500"></span>
             </span>
-            <span className="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1">
-              <Sparkles className="w-3.5 h-3.5" /> Demo Switcher
+            <span className="text-[11px] font-semibold tracking-tight text-zinc-200 flex items-center gap-1">
+              <Sparkles className="w-3 h-3 text-medusa-400" /> Demo Switcher
             </span>
           </div>
 
@@ -76,20 +76,20 @@ export default function QuickDemoBar() {
             <button
               onClick={toggleDarkMode}
               title={darkMode ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-              className="p-1 rounded-lg hover:bg-slate-800 text-slate-400 hover:text-amber-300 transition-colors"
+              className="p-1 rounded-md hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors"
             >
               {darkMode ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
             </button>
             <button
               onClick={resetDemoData}
               title="Reset Demo Data to Initial State"
-              className="p-1 rounded-lg hover:bg-slate-800 text-slate-400 hover:text-rose-400 transition-colors"
+              className="p-1 rounded-md hover:bg-zinc-800 text-zinc-400 hover:text-rose-400 transition-colors"
             >
               <RefreshCw className="w-3.5 h-3.5" />
             </button>
             <button
               onClick={() => setCollapsed(!collapsed)}
-              className="p-1 rounded-lg hover:bg-slate-800 text-slate-400 hover:text-white transition-colors"
+              className="p-1 rounded-md hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors"
             >
               {collapsed ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
             </button>
@@ -104,22 +104,22 @@ export default function QuickDemoBar() {
                 <button
                   key={role.name}
                   onClick={() => handleSwitch(role)}
-                  className={`flex flex-col items-start p-2 rounded-xl text-left transition-all border ${
+                  className={`flex flex-col items-start p-2 rounded-lg text-left transition-all border ${
                     isSelected
-                      ? 'bg-amber-500/20 border-amber-500 text-white shadow-md'
-                      : 'bg-slate-800/60 border-slate-700/50 hover:bg-slate-800 hover:border-slate-600 text-slate-300'
+                      ? 'bg-zinc-800 border-zinc-600 text-white shadow-sm ring-1 ring-medusa-500/50'
+                      : 'bg-zinc-900/80 border-zinc-800/80 hover:bg-zinc-800/80 hover:border-zinc-700 text-zinc-300'
                   }`}
                 >
                   <div className="flex items-center justify-between w-full">
-                    <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-400/90">
+                    <span className="text-[9px] font-semibold uppercase tracking-wider text-medusa-400">
                       {role.role}
                     </span>
-                    {isSelected && <Check className="w-3 h-3 text-amber-400" />}
+                    {isSelected && <Check className="w-3 h-3 text-medusa-400" />}
                   </div>
-                  <div className="text-xs font-bold truncate w-full text-white mt-0.5">
+                  <div className="text-xs font-semibold truncate w-full text-zinc-100 mt-0.5">
                     {role.name}
                   </div>
-                  <span className="text-[9px] text-slate-400 truncate mt-0.5">
+                  <span className="text-[9px] text-zinc-500 truncate mt-0.5">
                     {role.badge}
                   </span>
                 </button>

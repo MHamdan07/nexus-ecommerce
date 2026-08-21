@@ -29,88 +29,89 @@ export default function HomePage() {
   const newArrivals = products.slice(0, 8);
 
   return (
-    <div className="space-y-16 sm:space-y-24 pb-20 overflow-hidden">
+    <div className="space-y-12 sm:space-y-20 pb-20 overflow-hidden">
       {/* 1. Hero Section */}
-      <section className="relative min-h-[580px] lg:min-h-[660px] flex items-center bg-slate-950 text-white rounded-b-[2.5rem] sm:rounded-b-[3.5rem] overflow-hidden border-b border-slate-800 shadow-2xl">
+      <section className="relative min-h-[540px] lg:min-h-[620px] flex items-center bg-zinc-950 text-white rounded-b-3xl sm:rounded-b-[2.5rem] overflow-hidden border-b border-zinc-900 shadow-2xl">
         {/* Background ambient lighting */}
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-medusa-600/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-zinc-800/20 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-7 space-y-6 sm:space-y-8 animate-fade-in">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-amber-500/20 to-amber-600/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider">
-                <Sparkles className="w-4 h-4 text-amber-400" /> Discover Luxury. Shop Better. Earn Together.
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7 space-y-6 animate-fade-in">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium tracking-tight">
+                <span className="w-1.5 h-1.5 rounded-full bg-medusa-400"></span>
+                <span>Next-Gen Commerce & 5-Tier Affiliate Network</span>
               </div>
 
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] font-display">
-                Premium Lifestyle Essentials, <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-amber-500">
-                  Shared Wealth Platform.
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1] font-display">
+                Modern Essentials, <br />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-200 to-medusa-400">
+                  Shared Commerce Wealth.
                 </span>
               </h1>
 
-              <p className="text-sm sm:text-base text-slate-300 max-w-xl leading-relaxed">
-                Explore handcrafted raw silk pret, automatic sapphire timepieces, organic Himalayan Shilajit, and fast GaN tech while earning cascading 5-level referral commissions.
+              <p className="text-sm sm:text-base text-zinc-400 max-w-xl leading-relaxed">
+                Handcrafted raw silk pret, automatic sapphire timepieces, organic Himalayan Shilajit, and fast GaN tech paired with a real-time multi-level referral engine.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3.5 pt-2">
+              <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Link
                   to="/shop"
-                  className="px-7 py-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition-all shadow-xl hover:shadow-amber-500/20 active:scale-95 flex items-center gap-2"
+                  className="px-6 py-3 rounded-lg bg-white hover:bg-zinc-100 text-zinc-950 font-semibold text-xs transition-all shadow-sm active:scale-98 flex items-center gap-2"
                 >
-                  <span>Explore Catalog</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <span>Explore Storefront</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
 
                 <Link
                   to="/become-affiliate"
-                  className="px-7 py-4 rounded-2xl bg-slate-900/80 hover:bg-slate-800 text-white font-bold text-sm border border-slate-700 transition-all active:scale-95 flex items-center gap-2"
+                  className="px-6 py-3 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-200 font-medium text-xs border border-zinc-800 transition-all active:scale-98 flex items-center gap-2"
                 >
-                  <Percent className="w-4 h-4 text-amber-400" />
-                  <span>Join Affiliate Program (10%)</span>
+                  <Percent className="w-3.5 h-3.5 text-medusa-400" />
+                  <span>Join Affiliate Program</span>
                 </Link>
               </div>
 
               {/* Trust markers */}
-              <div className="pt-6 border-t border-slate-800/80 grid grid-cols-3 gap-4 text-xs">
+              <div className="pt-6 border-t border-zinc-800/80 grid grid-cols-3 gap-4 text-xs">
                 <div>
-                  <div className="text-xl font-extrabold text-white font-display">10,000+</div>
-                  <div className="text-slate-400 text-[11px]">Happy Customers</div>
+                  <div className="text-xl font-bold text-white font-display">10,000+</div>
+                  <div className="text-zinc-500 text-[11px]">Active Customers</div>
                 </div>
                 <div>
-                  <div className="text-xl font-extrabold text-amber-400 font-display">Rs. 45M+</div>
-                  <div className="text-slate-400 text-[11px]">Affiliate Payouts</div>
+                  <div className="text-xl font-bold text-zinc-200 font-display">Rs. 45M+</div>
+                  <div className="text-zinc-500 text-[11px]">Affiliate Payouts</div>
                 </div>
                 <div>
-                  <div className="text-xl font-extrabold text-emerald-400 font-display">100%</div>
-                  <div className="text-slate-400 text-[11px]">Authentic Products</div>
+                  <div className="text-xl font-bold text-emerald-400 font-display">100%</div>
+                  <div className="text-zinc-500 text-[11px]">Verified Products</div>
                 </div>
               </div>
             </div>
 
             {/* Hero Image Showcase */}
             <div className="lg:col-span-5 relative">
-              <div className="relative mx-auto max-w-sm sm:max-w-md aspect-[4/5] rounded-3xl overflow-hidden border-2 border-slate-800 shadow-2xl bg-slate-900 group">
+              <div className="relative mx-auto max-w-sm sm:max-w-md aspect-[4/5] rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl bg-zinc-900 group">
                 <img
                   src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop"
                   alt="Aethelgard Watch"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-700 ease-out"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-90" />
+                <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-transparent to-transparent" />
 
                 {/* Overlay Card */}
-                <div className="absolute bottom-6 inset-x-6 bg-slate-900/90 backdrop-blur-xl border border-slate-800 p-4 rounded-2xl shadow-xl flex items-center justify-between">
+                <div className="absolute bottom-4 inset-x-4 bg-zinc-900/95 backdrop-blur-md border border-zinc-800 p-3.5 rounded-xl shadow-lg flex items-center justify-between">
                   <div>
-                    <span className="text-[10px] uppercase font-bold text-amber-400">Featured Collection</span>
-                    <h4 className="text-xs font-bold text-white">Aethelgard Royal Sapphire</h4>
-                    <span className="text-xs font-extrabold text-white">{formatPKR(18500)}</span>
+                    <span className="text-[10px] uppercase font-semibold text-medusa-400">Featured</span>
+                    <h4 className="text-xs font-semibold text-white">Aethelgard Royal Sapphire</h4>
+                    <span className="text-xs font-bold text-zinc-200">{formatPKR(18500)}</span>
                   </div>
                   <Link
                     to="/product/aethelgard-chronograph-royal-sapphire"
-                    className="p-2.5 rounded-xl bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition-colors"
+                    className="p-2 rounded-lg bg-white text-zinc-950 font-semibold hover:bg-zinc-100 transition-colors"
                   >
-                    <ArrowRight className="w-4 h-4" />
+                    <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
               </div>
@@ -121,7 +122,7 @@ export default function HomePage() {
 
       {/* 2. Value Propositions Ticker */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
           {[
             { icon: Truck, title: 'Express Delivery', desc: 'Across 150+ cities in Pakistan' },
             { icon: ShieldCheck, title: '100% Guaranteed', desc: 'Lab-tested & certified purity' },
@@ -132,14 +133,14 @@ export default function HomePage() {
             return (
               <div
                 key={i}
-                className="flex flex-col sm:flex-row items-start sm:items-center gap-3.5 p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm"
+                className="flex flex-col sm:flex-row items-start sm:items-center gap-3 p-3.5 sm:p-4 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800/80 shadow-subtle"
               >
-                <div className="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
-                  <Icon className="w-5 h-5" />
+                <div className="w-8 h-8 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 flex items-center justify-center shrink-0">
+                  <Icon className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-slate-900 dark:text-white leading-tight">{feat.title}</h4>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">{feat.desc}</p>
+                  <h4 className="text-xs font-semibold text-zinc-900 dark:text-zinc-100 leading-tight">{feat.title}</h4>
+                  <p className="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5">{feat.desc}</p>
                 </div>
               </div>
             );

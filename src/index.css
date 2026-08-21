@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,16 +6,31 @@
 
 @layer base {
   :root {
-    --color-primary: 99 102 241;
-    --color-accent: 245 158 11;
-    --color-success: 16 185 129;
-    --color-danger: 244 63 94;
-    --color-warning: 245 158 11;
-    --color-info: 14 165 233;
+    --ui-bg-base: #ffffff;
+    --ui-bg-subtle: #fafafa;
+    --ui-bg-component: #f4f4f5;
+    --ui-fg-base: #18181b;
+    --ui-fg-subtle: #71717a;
+    --ui-fg-muted: #a1a1aa;
+    --ui-border-base: #e4e4e7;
+    --ui-border-strong: #d4d4d8;
+    --medusa-accent: #7c3aed;
+  }
+
+  .dark {
+    --ui-bg-base: #18181b;
+    --ui-bg-subtle: #09090b;
+    --ui-bg-component: #27272a;
+    --ui-fg-base: #fafafa;
+    --ui-fg-subtle: #a1a1aa;
+    --ui-fg-muted: #71717a;
+    --ui-border-base: #27272a;
+    --ui-border-strong: #3f3f46;
+    --medusa-accent: #8b5cf6;
   }
 
   html {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
     text-rendering: optimizeLegibility;
@@ -24,7 +39,7 @@
   }
 
   body {
-    @apply bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 antialiased transition-colors duration-200;
+    @apply bg-zinc-50 text-zinc-900 dark:bg-[#09090b] dark:text-zinc-100 antialiased transition-colors duration-150;
     min-height: 100vh;
   }
 
@@ -35,20 +50,20 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
-    @apply text-slate-900 dark:text-white font-bold tracking-tight;
+    font-family: 'Inter', 'Outfit', sans-serif;
+    @apply text-zinc-900 dark:text-zinc-50 font-semibold tracking-tight;
   }
 
-  /* Improved focus outlines */
+  /* Medusa Minimal Focus Rings */
   :focus-visible {
-    @apply outline-none ring-2 ring-amber-500/60 ring-offset-2 ring-offset-white dark:ring-offset-slate-950;
+    @apply outline-none ring-2 ring-zinc-900/40 dark:ring-white/40 ring-offset-1 ring-offset-white dark:ring-offset-zinc-950;
   }
 }
 
-/* Custom sleek modern scrollbars */
+/* Custom Medusa Minimal Scrollbars */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
 }
 
 ::-webkit-scrollbar-track {
@@ -56,59 +71,76 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-slate-300/80 dark:bg-slate-700/80 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600 transition-colors;
+  @apply bg-zinc-300 dark:bg-zinc-800 rounded-full hover:bg-zinc-400 dark:hover:bg-zinc-700 transition-colors;
 }
 
-/* Modern Glassmorphism Utilities */
+/* Medusa UI Buttons */
+.medusa-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-zinc-900 text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 text-xs font-semibold tracking-tight transition-all active:scale-[0.98] shadow-sm disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.medusa-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-50 dark:hover:bg-zinc-800/80 text-xs font-semibold tracking-tight transition-all active:scale-[0.98] shadow-subtle disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.medusa-btn-accent {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-medusa-600 hover:bg-medusa-700 text-white text-xs font-semibold tracking-tight transition-all active:scale-[0.98] shadow-sm disabled:opacity-50 disabled:pointer-events-none;
+}
+
+/* Medusa Panels & Cards */
+.medusa-card {
+  @apply bg-white dark:bg-zinc-900/90 border border-zinc-200/90 dark:border-zinc-800/90 rounded-xl shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition-all duration-200;
+}
+
+.medusa-card-hover {
+  @apply hover:border-zinc-300 dark:hover:border-zinc-700 hover:shadow-md;
+}
+
 .glass-panel {
-  @apply bg-white/85 dark:bg-slate-900/85 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 shadow-subtle;
+  @apply bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md border border-zinc-200/80 dark:border-zinc-800/80 shadow-subtle;
 }
 
 .glass-card {
-  @apply bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 shadow-premium transition-all duration-300;
+  @apply bg-white dark:bg-zinc-900 border border-zinc-200/90 dark:border-zinc-800/90 shadow-sm transition-all duration-200;
 }
 
 .glass-dropdown {
-  @apply bg-white/95 dark:bg-slate-900/95 backdrop-blur-2xl border border-slate-200/90 dark:border-slate-800/90 shadow-2xl;
+  @apply bg-white/95 dark:bg-zinc-900/95 backdrop-blur-xl border border-zinc-200 dark:border-zinc-800 shadow-xl;
 }
 
-/* Glow highlights */
+/* Medusa Subtle Accents & Glows */
+.glow-medusa {
+  box-shadow: 0 0 24px -4px rgba(124, 58, 237, 0.25);
+}
+
 .glow-gold {
-  box-shadow: 0 0 30px -5px rgba(245, 158, 11, 0.35);
+  box-shadow: 0 0 20px -4px rgba(245, 158, 11, 0.2);
 }
 
 .glow-primary {
-  box-shadow: 0 0 30px -5px rgba(99, 102, 241, 0.35);
+  box-shadow: 0 0 20px -4px rgba(24, 24, 27, 0.15);
 }
 
 .glow-emerald {
-  box-shadow: 0 0 30px -5px rgba(16, 185, 129, 0.35);
-}
-
-.ambient-gradient {
-  background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.08) 0%, transparent 70%);
-}
-
-.ambient-gradient-dark {
-  background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.12) 0%, transparent 60%);
+  box-shadow: 0 0 20px -4px rgba(16, 185, 129, 0.2);
 }
 
 /* Text Gradients */
+.text-gradient-medusa {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-medusa-600 via-medusa-500 to-indigo-600;
+}
+
 .text-gradient-gold {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-500 via-amber-400 to-amber-600;
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-600 via-amber-500 to-amber-700;
 }
 
 .text-gradient-primary {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-indigo-500 via-purple-500 to-amber-500;
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-zinc-900 via-zinc-700 to-zinc-950 dark:from-white dark:via-zinc-200 dark:to-zinc-400;
 }
 
-.text-gradient-emerald {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 via-teal-400 to-emerald-600;
-}
-
-/* Modern Card Hover Effects */
+/* Card Hover micro-interaction */
 .card-hover-lift {
-  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-premium-hover;
+  @apply transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md;
 }
 
 /* Hide scrollbar for clean tab bars */

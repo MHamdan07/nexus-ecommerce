@@ -35,17 +35,17 @@ export default function CustomerLayout() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50/60 dark:bg-[#090d16] text-slate-900 dark:text-slate-100 flex flex-col">
+    <div className="min-h-screen bg-zinc-50 dark:bg-[#09090b] text-zinc-900 dark:text-zinc-100 flex flex-col">
       {/* Top Header Bar */}
-      <header className="sticky top-0 z-20 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800">
+      <header className="sticky top-0 z-20 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-xl border-b border-zinc-200/80 dark:border-zinc-800/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link to="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-xl bg-slate-900 dark:bg-amber-500 flex items-center justify-center text-white dark:text-slate-950 font-black text-sm">
-                A
+              <div className="w-8 h-8 rounded-lg bg-zinc-950 dark:bg-white flex items-center justify-center text-white dark:text-zinc-950 font-bold text-sm">
+                N
               </div>
-              <span className="font-bold text-base font-display">
-                NEXUS <span className="text-amber-500 font-normal text-xs uppercase tracking-wider">Customer Portal</span>
+              <span className="font-semibold text-sm tracking-tight font-display">
+                NEXUS <span className="text-zinc-400 font-normal text-xs uppercase tracking-wider">Customer Portal</span>
               </span>
             </Link>
           </div>
@@ -53,25 +53,25 @@ export default function CustomerLayout() {
           <div className="flex items-center gap-3">
             <Link
               to="/shop"
-              className="text-xs font-bold text-amber-600 dark:text-amber-400 hover:underline px-3 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/40"
+              className="text-xs font-semibold text-zinc-900 dark:text-zinc-100 hover:underline px-3 py-1.5 rounded-lg bg-zinc-100 dark:bg-zinc-800"
             >
               Browse Shop &rarr;
             </Link>
 
             <Link
               to="/affiliate/dashboard"
-              className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-amber-500"
+              className="hidden sm:flex items-center gap-1.5 text-xs font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white"
             >
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" /> Switch to Affiliate
+              <Sparkles className="w-3.5 h-3.5 text-medusa-500" /> Switch to Affiliate
             </Link>
 
-            <div className="flex items-center gap-2 border-l border-slate-200 dark:border-slate-800 pl-3">
+            <div className="flex items-center gap-2 border-l border-zinc-200 dark:border-zinc-800 pl-3">
               <img
                 src={currentUser?.avatar || 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop'}
                 alt={currentUser?.name}
-                className="w-8 h-8 rounded-full object-cover border border-amber-500/40"
+                className="w-7 h-7 rounded-md object-cover border border-zinc-200 dark:border-zinc-700"
               />
-              <span className="text-xs font-bold hidden md:inline">{currentUser?.name || 'Customer'}</span>
+              <span className="text-xs font-semibold hidden md:inline">{currentUser?.name || 'Customer'}</span>
             </div>
           </div>
         </div>

@@ -53,23 +53,23 @@ export default function PublicLayout() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50/50 dark:bg-[#090d16] text-slate-900 dark:text-slate-100 selection:bg-amber-500 selection:text-white">
+    <div className="min-h-screen flex flex-col bg-zinc-50 dark:bg-[#09090b] text-zinc-900 dark:text-zinc-100 selection:bg-zinc-900 selection:text-white dark:selection:bg-white dark:selection:text-zinc-950">
       {/* Top Banner Ticker */}
-      <div className="bg-slate-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+      <div className="bg-zinc-950 text-zinc-300 text-xs py-1.5 px-4 border-b border-zinc-900">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 font-extrabold text-[10px] uppercase">
+            <span className="px-2 py-0.5 rounded-md bg-zinc-800 text-zinc-200 font-semibold text-[10px] uppercase tracking-wider border border-zinc-700">
               Limited Offer
             </span>
-            <span className="hidden sm:inline">Free Express Delivery across Pakistan on orders above Rs. 5,000</span>
-            <span className="sm:hidden">Free Delivery above Rs. 5,000</span>
+            <span className="hidden sm:inline text-zinc-400">Free Express Delivery across Pakistan on orders above Rs. 5,000</span>
+            <span className="sm:hidden text-zinc-400">Free Delivery above Rs. 5,000</span>
           </div>
 
           <div className="flex items-center gap-4 text-[11px]">
-            <Link to="/become-affiliate" className="hover:text-amber-400 transition-colors font-medium flex items-center gap-1">
-              <Sparkles className="w-3 h-3 text-amber-400" /> Earn up to 10% Affiliate Commission
+            <Link to="/become-affiliate" className="hover:text-white transition-colors font-medium flex items-center gap-1.5 text-zinc-300">
+              <Sparkles className="w-3 h-3 text-medusa-400" /> Earn up to 10% Affiliate Commission
             </Link>
-            <div className="hidden md:flex items-center gap-2 border-l border-slate-700 pl-4">
+            <div className="hidden md:flex items-center gap-2 border-l border-zinc-800 pl-4 text-zinc-400">
               <span>Helpline: +92 (042) 3588-9900</span>
             </div>
           </div>
@@ -77,37 +77,37 @@ export default function PublicLayout() {
       </div>
 
       {/* Main Navigation Bar */}
-      <header className="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <header className="sticky top-0 z-30 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-xl border-b border-zinc-200/80 dark:border-zinc-800/80 transition-colors">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2.5 group">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-slate-950 via-slate-900 to-amber-600 dark:from-amber-600 dark:to-amber-500 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
-              <span className="font-extrabold text-xl tracking-tighter">A</span>
+            <div className="w-8 h-8 rounded-lg bg-zinc-950 dark:bg-white flex items-center justify-center text-white dark:text-zinc-950 shadow-sm group-hover:scale-105 transition-transform font-bold text-sm">
+              N
             </div>
             <div className="flex flex-col">
-              <span className="font-black text-xl tracking-tight text-slate-950 dark:text-white leading-none font-display">
-                NEXUS<span className="text-amber-500">.</span>
+              <span className="font-bold text-base tracking-tight text-zinc-950 dark:text-white leading-none font-display">
+                NEXUS<span className="text-medusa-500">.</span>
               </span>
-              <span className="text-[10px] tracking-widest text-slate-400 font-semibold uppercase">
-                Luxury & Commerce
+              <span className="text-[9px] tracking-widest text-zinc-400 dark:text-zinc-500 font-medium uppercase mt-0.5">
+                Commerce & Network
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+          <nav className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
                 <Link
                   key={link.name}
                   to={link.path}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
                     link.highlight
-                      ? 'text-amber-600 dark:text-amber-400 bg-amber-500/10 hover:bg-amber-500/20'
+                      ? 'text-medusa-600 dark:text-medusa-400 bg-medusa-50 dark:bg-medusa-950/40 hover:bg-medusa-100 dark:hover:bg-medusa-900/40'
                       : isActive
-                      ? 'text-slate-950 dark:text-white bg-slate-100 dark:bg-slate-800'
-                      : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/50'
+                      ? 'text-zinc-950 dark:text-white bg-zinc-100 dark:bg-zinc-800 font-semibold'
+                      : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white hover:bg-zinc-50 dark:hover:bg-zinc-800/50'
                   }`}
                 >
                   {link.name}
@@ -117,25 +117,25 @@ export default function PublicLayout() {
           </nav>
 
           {/* Right Action Icons */}
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="flex items-center gap-1.5 sm:gap-2">
             {/* Search Trigger */}
             <button
               onClick={() => setSearchOpen(true)}
               aria-label="Search catalog"
-              className="p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="p-2 rounded-lg text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
             >
-              <Search className="w-5 h-5" />
+              <Search className="w-4 h-4" />
             </button>
 
             {/* Wishlist Link */}
             <Link
               to="/account/wishlist"
               aria-label="Wishlist"
-              className="relative p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="relative p-2 rounded-lg text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
             >
-              <Heart className="w-5 h-5" />
+              <Heart className="w-4 h-4" />
               {wishlist.length > 0 && (
-                <span className="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-rose-500 text-white text-[10px] font-bold flex items-center justify-center shadow-sm">
+                <span className="absolute top-1 right-1 w-3.5 h-3.5 rounded-full bg-rose-500 text-white text-[9px] font-bold flex items-center justify-center">
                   {wishlist.length}
                 </span>
               )}
@@ -145,11 +145,11 @@ export default function PublicLayout() {
             <button
               onClick={() => setCartOpen(true)}
               aria-label="Shopping Cart"
-              className="relative p-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="relative p-2 rounded-lg text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
             >
-              <ShoppingBag className="w-5 h-5" />
+              <ShoppingBag className="w-4 h-4" />
               {totalCartCount > 0 && (
-                <span className="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-amber-500 text-slate-950 text-[10px] font-extrabold flex items-center justify-center shadow-sm animate-pulse">
+                <span className="absolute top-1 right-1 w-3.5 h-3.5 rounded-full bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 text-[9px] font-bold flex items-center justify-center">
                   {totalCartCount}
                 </span>
               )}
@@ -164,28 +164,28 @@ export default function PublicLayout() {
                     currentUser.role === 'affiliate' ? '/affiliate/dashboard' :
                     currentUser.role === 'partner' ? '/partner/dashboard' : '/account'
                   }
-                  className="flex items-center gap-2 p-1.5 pr-3 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all border border-slate-200 dark:border-slate-700"
+                  className="flex items-center gap-2 p-1 pr-2.5 rounded-lg bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-all border border-zinc-200/80 dark:border-zinc-700/80"
                 >
                   <img
                     src={currentUser.avatar}
                     alt={currentUser.name}
-                    className="w-7 h-7 rounded-xl object-cover"
+                    className="w-6 h-6 rounded-md object-cover"
                   />
                   <div className="hidden sm:flex flex-col text-left">
-                    <span className="text-xs font-bold text-slate-900 dark:text-white leading-none truncate max-w-[100px]">
+                    <span className="text-xs font-semibold text-zinc-900 dark:text-white leading-none truncate max-w-[90px]">
                       {currentUser.name}
                     </span>
-                    <span className="text-[9px] uppercase font-bold text-amber-600 dark:text-amber-400">
+                    <span className="text-[8px] uppercase font-bold text-medusa-600 dark:text-medusa-400 mt-0.5">
                       {currentUser.role}
                     </span>
                   </div>
-                  <ChevronDown className="w-3.5 h-3.5 text-slate-400" />
+                  <ChevronDown className="w-3 h-3 text-zinc-400" />
                 </Link>
               </div>
             ) : (
               <Link
                 to="/login"
-                className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-bold bg-slate-900 dark:bg-amber-600 hover:bg-amber-600 dark:hover:bg-amber-500 text-white transition-all shadow-md active:scale-95"
+                className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 dark:bg-white dark:hover:bg-zinc-100 text-white dark:text-zinc-950 transition-all active:scale-95 shadow-sm"
               >
                 <User className="w-3.5 h-3.5" />
                 <span>Sign In</span>
@@ -195,9 +195,9 @@ export default function PublicLayout() {
             {/* Mobile Menu Toggle */}
             <button
               onClick={() => setMobileMenuOpen(true)}
-              className="lg:hidden p-2.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+              className="lg:hidden p-2 rounded-lg text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800"
             >
-              <Menu className="w-6 h-6" />
+              <Menu className="w-5 h-5" />
             </button>
           </div>
         </div>

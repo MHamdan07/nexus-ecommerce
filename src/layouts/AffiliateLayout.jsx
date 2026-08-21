@@ -43,20 +43,20 @@ export default function AffiliateLayout() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
+    <div className="min-h-screen bg-[#09090b] text-zinc-100 flex flex-col font-sans selection:bg-zinc-100 selection:text-zinc-950">
       {/* Top Header */}
-      <header className="sticky top-0 z-30 bg-slate-900/90 backdrop-blur-xl border-b border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between py-3.5">
+      <header className="sticky top-0 z-30 bg-zinc-900/90 backdrop-blur-xl border-b border-zinc-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between py-3">
           <div className="flex items-center gap-3">
-            <Link to="/" className="flex items-center gap-2">
-              <div className="w-9 h-9 rounded-2xl bg-amber-500 flex items-center justify-center text-slate-950 font-black text-lg">
-                A
+            <Link to="/" className="flex items-center gap-2.5">
+              <div className="w-8 h-8 rounded-lg bg-medusa-600 flex items-center justify-center text-white font-bold text-sm shadow-sm">
+                N
               </div>
               <div className="flex flex-col">
-                <span className="font-bold text-sm tracking-tight text-white leading-none">
+                <span className="font-semibold text-sm tracking-tight text-white leading-none font-display">
                   NEXUS AFFILIATE
                 </span>
-                <span className="text-[10px] text-amber-400 font-bold uppercase tracking-widest mt-0.5">
+                <span className="text-[9px] text-medusa-400 font-semibold uppercase tracking-wider mt-0.5">
                   5-Tier Network System
                 </span>
               </div>
@@ -65,35 +65,35 @@ export default function AffiliateLayout() {
 
           {/* Quick Balance Header Pill */}
           <div className="flex items-center gap-3">
-            <div className="hidden sm:flex items-center gap-2.5 bg-slate-800/90 border border-slate-700/80 px-3.5 py-1.5 rounded-2xl">
+            <div className="hidden sm:flex items-center gap-2.5 bg-zinc-800/80 border border-zinc-700/80 px-3 py-1 rounded-lg">
               <div className="flex flex-col text-right">
-                <span className="text-[9px] uppercase tracking-wider text-slate-400 font-semibold">Available Wallet</span>
-                <span className="text-xs font-extrabold text-amber-400">{formatPKR(currentUser?.walletBalance || 18450)}</span>
+                <span className="text-[9px] uppercase tracking-wider text-zinc-400 font-medium">Available Wallet</span>
+                <span className="text-xs font-bold text-emerald-400">{formatPKR(currentUser?.walletBalance || 18450)}</span>
               </div>
               <Link
                 to="/affiliate/withdrawals"
-                className="p-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 transition-colors"
+                className="p-1 rounded-md bg-white text-zinc-950 hover:bg-zinc-200 transition-colors"
                 title="Withdraw Funds"
               >
-                <ArrowDownToLine className="w-3.5 h-3.5" />
+                <ArrowDownToLine className="w-3 h-3" />
               </Link>
             </div>
 
             <Link
               to="/shop"
-              className="text-xs font-semibold text-slate-300 hover:text-white px-3 py-1.5 rounded-xl bg-slate-800 border border-slate-700 hidden md:flex items-center gap-1"
+              className="text-xs font-medium text-zinc-300 hover:text-white px-3 py-1.5 rounded-lg bg-zinc-800 border border-zinc-700/80 hidden md:flex items-center gap-1"
             >
               <span>Storefront</span>
-              <ExternalLink className="w-3 h-3 text-slate-400" />
+              <ExternalLink className="w-3 h-3 text-zinc-400" />
             </Link>
 
-            <div className="flex items-center gap-2 border-l border-slate-800 pl-3">
+            <div className="flex items-center gap-2 border-l border-zinc-800 pl-3">
               <img
                 src={currentUser?.avatar || 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop'}
                 alt={currentUser?.name}
-                className="w-8 h-8 rounded-full object-cover border-2 border-amber-500"
+                className="w-7 h-7 rounded-md object-cover border border-medusa-500/50"
               />
-              <span className="text-xs font-bold text-white hidden md:inline">{currentUser?.name || 'Ahmed Raza'}</span>
+              <span className="text-xs font-medium text-white hidden md:inline">{currentUser?.name || 'Ahmed Raza'}</span>
             </div>
           </div>
         </div>

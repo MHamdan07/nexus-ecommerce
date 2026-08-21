@@ -69,28 +69,28 @@ export default function AdminLayout() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-900 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-950">
+    <div className="min-h-screen bg-[#09090b] text-zinc-100 flex flex-col font-sans selection:bg-white selection:text-zinc-950">
       {/* Admin Header */}
-      <header className="sticky top-0 z-30 bg-slate-950/90 backdrop-blur-xl border-b border-slate-800">
-        <div className="px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between py-3">
+      <header className="sticky top-0 z-30 bg-zinc-900/90 backdrop-blur-xl border-b border-zinc-800">
+        <div className="px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between py-3">
           <div className="flex items-center gap-4">
             <button
               onClick={() => setSidebarOpen(!sidebarOpen)}
-              className="lg:hidden p-2 rounded-xl bg-slate-800 text-slate-300 hover:text-white"
+              className="lg:hidden p-2 rounded-lg bg-zinc-800 text-zinc-300 hover:text-white"
             >
               <Menu className="w-5 h-5" />
             </button>
 
             <Link to="/admin" className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-500 to-amber-600 flex items-center justify-center text-slate-950 font-black text-lg shadow-lg">
-                A
+              <div className="w-8 h-8 rounded-lg bg-medusa-600 flex items-center justify-center text-white font-bold text-sm shadow-sm">
+                N
               </div>
               <div className="flex flex-col">
-                <span className="font-extrabold text-sm tracking-tight text-white leading-none font-display">
-                  NEXUS CONTROL CENTER
+                <span className="font-semibold text-sm tracking-tight text-white leading-none font-display">
+                  NEXUS CONTROL
                 </span>
-                <span className="text-[9px] uppercase tracking-widest text-amber-400 font-bold mt-0.5">
-                  Super Administrative Suite
+                <span className="text-[9px] uppercase tracking-wider text-medusa-400 font-semibold mt-0.5">
+                  Admin Workspace
                 </span>
               </div>
             </Link>
@@ -99,13 +99,13 @@ export default function AdminLayout() {
           <div className="flex items-center gap-3">
             <Link
               to="/"
-              className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold border border-slate-700 transition-colors"
+              className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-300 text-xs font-medium border border-zinc-700 transition-colors"
             >
               <span>Public Storefront</span>
               <ExternalLink className="w-3 h-3" />
             </Link>
 
-            <div className="flex items-center gap-3 border-l border-slate-800 pl-3">
+            <div className="flex items-center gap-3 border-l border-zinc-800 pl-3">
               <img
                 src={currentUser?.avatar || 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop'}
                 alt="Admin"
