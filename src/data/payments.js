@@ -1,0 +1,53 @@
+export const initialPayments = [
+  {
+    id: 'PAY-8801',
+    orderId: 'ORD-10294',
+    userId: 'usr-customer-02',
+    customerName: 'Hamza Malik',
+    method: 'Easypaisa',
+    amount: 10000,
+    transactionId: 'EP-7721839',
+    accountNumber: '03458899221',
+    accountTitle: 'Hamza Malik',
+    proofImage: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=800&auto=format&fit=crop',
+    submittedAt: '2025-02-19T09:20:00Z',
+    status: 'Pending Verification',
+    reviewedBy: null,
+    reviewedAt: null,
+    rejectionReason: null
+  },
+  {
+    id: 'PAY-8802',
+    orderId: 'ORD-10293',
+    userId: 'usr-customer-01',
+    customerName: 'Sara Khan',
+    method: 'JazzCash',
+    amount: 22100,
+    transactionId: 'JC9928120',
+    accountNumber: '03015550192',
+    accountTitle: 'Sara Khan',
+    proofImage: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=800&auto=format&fit=crop',
+    submittedAt: '2025-02-18T14:35:00Z',
+    status: 'Approved',
+    reviewedBy: 'Zubair Khan (Admin)',
+    reviewedAt: '2025-02-18T15:10:00Z',
+    rejectionReason: null
+  },
+  {
+    id: 'PAY-8803',
+    orderId: 'ORD-10288',
+    userId: 'usr-customer-01',
+    customerName: 'Sara Khan',
+    method: 'Bank Transfer (Meezan Bank)',
+    amount: 13100,
+    transactionId: 'FT-20250210-991',
+    accountNumber: '0102010992810',
+    accountTitle: 'Sara Khan',
+    proofImage: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=800&auto=format&fit=crop',
+    submittedAt: '2025-02-10T11:20:00Z',
+    status: 'Approved',
+    reviewedBy: 'Zubair Khan (Admin)',
+    reviewedAt: '2025-02-10T11:45:00Z',
+    rejectionReason: null
+  }
+];

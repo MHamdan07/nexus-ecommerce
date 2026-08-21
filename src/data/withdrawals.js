@@ -1,0 +1,50 @@
+export const initialWithdrawals = [
+  {
+    id: 'WDR-901',
+    userId: 'usr-affiliate-01',
+    userName: 'Ahmed Raza',
+    userRole: 'affiliate',
+    requestedAmount: 10000,
+    feePercent: 5,
+    feeAmount: 500,
+    netAmount: 9500,
+    paymentMethod: 'JazzCash',
+    accountDetails: '0321-4458921 (Ahmed Raza)',
+    status: 'Approved',
+    createdAt: '2025-02-12T10:00:00Z',
+    processedAt: '2025-02-12T14:30:00Z',
+    transactionRef: 'JC-WDR-778810'
+  },
+  {
+    id: 'WDR-902',
+    userId: 'usr-affiliate-01',
+    userName: 'Ahmed Raza',
+    userRole: 'affiliate',
+    requestedAmount: 10550,
+    feePercent: 5,
+    feeAmount: 527.5,
+    netAmount: 10022.5,
+    paymentMethod: 'Bank Transfer (Meezan Bank)',
+    accountDetails: '01020104882199 - Ahmed Raza',
+    status: 'Completed',
+    createdAt: '2025-01-28T09:30:00Z',
+    processedAt: '2025-01-28T16:00:00Z',
+    transactionRef: 'FT-WDR-992182'
+  },
+  {
+    id: 'WDR-903',
+    userId: 'usr-partner-01',
+    userName: 'Dr. Tariq Mahmood',
+    userRole: 'partner',
+    requestedAmount: 25000,
+    feePercent: 0,
+    feeAmount: 0,
+    netAmount: 25000,
+    paymentMethod: 'Bank Transfer (Standard Chartered)',
+    accountDetails: 'SCB-01992810012 - Dr. Tariq Mahmood',
+    status: 'Approved',
+    createdAt: '2025-02-14T11:00:00Z',
+    processedAt: '2025-02-14T15:00:00Z',
+    transactionRef: 'SCB-FT-88192'
+  }
+];
